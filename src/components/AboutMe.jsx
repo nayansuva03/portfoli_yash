@@ -55,7 +55,7 @@ export default function AboutMe({
     const age = getAge(BIRTH_DATE);
 
     const facts = [
-        { label: "Full name", value: "Yash Giri Yogesh Giri Goswami" },
+        { label: "Full name", value: "Yash Giri Goswami" },
         { label: "Age", value: `${age} years` },
         { label: "Born", value: "18 September 2007" },
         { label: "Based in", value: "Junagadh, Gujarat, India" },

@@ -1,3 +1,15 @@
+import thumb01 from "../assets/insta_images/01.jpg";
+import thumb02 from "../assets/insta_images/02.jpg";
+import thumb03 from "../assets/insta_images/03.jpg";
+import thumb04 from "../assets/insta_images/04.jpg";
+
+export const yt_thumbnails = {
+  reel_01: thumb01,
+  reel_02: thumb02,
+  reel_03: thumb03,
+  reel_04: thumb04,
+};
+
 export const insta_thumbnails = {
   reel_01: "src/assets/insta_images/01.jpg",
   reel_02: "src/assets/insta_images/02.jpg",

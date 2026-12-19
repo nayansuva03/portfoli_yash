@@ -1,7 +1,11 @@
+import thumb01 from "../assets/yt_images/01.jpg";
+import thumb02 from "../assets/yt_images/02.jpg";
+import thumb03 from "../assets/yt_images/03.jpg";
+
 export const yt_thumbnails = {
-  video_01: "src/assets/yt_images/01.jpg",
-  video_02: "src/assets/yt_images/02.jpg",
-  video_03: "src/assets/yt_images/03.jpg",
+  video_01: thumb01,
+  video_02: thumb02,
+  video_03: thumb03,
 };
 
 export const yt_videos = [
