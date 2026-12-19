@@ -1,3 +1,6 @@
+import portrait from "../assets/images/portrait.png"
+
+
 const BIRTH_DATE = new Date(2007, 8, 18); // 18 September 2007
 
 function getAge(born) {
@@ -46,7 +49,7 @@ const LINKS = [
 ];
 
 export default function AboutMe({
-    portraitSrc = "src/assets/images/portrait.png",
+    portraitSrc = portrait,
     portraitPosition = "50% 30%",
 }) {
     const age = getAge(BIRTH_DATE);

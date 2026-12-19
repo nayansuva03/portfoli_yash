@@ -1,7 +1,7 @@
-import portrait from "src/assets/images/portrait.png"
+import portrait from "../assets/images/portrait.png"
 
 export default function Hero({
-    portraitSrc = { portrait },
+    portraitSrc = portrait,
     portraitPosition = "50% 35%",
     eyebrow = "Content Creator",
     locationNote = "BASED IN INDIA · Gujarat",

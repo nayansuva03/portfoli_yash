@@ -1,20 +1,26 @@
+export const yt_thumbnails = {
+  video_01: "src/assets/yt_images/01.jpg",
+  video_02: "src/assets/yt_images/02.jpg",
+  video_03: "src/assets/yt_images/03.jpg",
+};
+
 export const yt_videos = [
   {
     id: "01",
     title: `Aavo Nav Lakh Nejadi | Yash Goswami | આવો નવલખ નેજાડી | Yaro Digital Presents #khodal #mogal`,
-    thumbnail: "src/assets/yt_images/01.jpg",
+    thumbnail: yt_thumbnails.video_01,
     url: "https://www.youtube.com/watch?v=1Cd-HiD-hUw",
   },
   {
     id: "02",
     title: `Bhai Bahen No Prem|ભાઈ બહેન નો પ્રેમ Yash Goswami|Parth Shukla|Tulsi Dave.|Rakshabandhan|#song `,
-    thumbnail: "src/assets/yt_images/02.jpg",
+    thumbnail: yt_thumbnails.video_02,
     url: "https://www.youtube.com/watch?v=7HyCQ8h5jKE",
   },
   {
     id: "03",
     title: `ડાકલા "ભજતા તને હે માડી" Bhajata Tane He Maadi |Yash Goswami, Tulsi Dave, Parth Shukla| #dakla `,
-    thumbnail: "src/assets/yt_images/03.jpg",
+    thumbnail: yt_thumbnails.video_03,
     url: "https://www.youtube.com/watch?v=X4xwK-OCvQQ",
   },
 ];
