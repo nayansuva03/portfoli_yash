@@ -1,7 +1,7 @@
+import portrait from "src/assets/images/portrait.png"
+
 export default function Hero({
-    portraitSrc = "src/assets/images/portrait.png",
-    // Tune this to move the face up/down inside the frame.
-    // "50% 0%" = show the top of the photo, "50% 100%" = show the bottom.
+    portraitSrc = { portrait },
     portraitPosition = "50% 35%",
     eyebrow = "Content Creator",
     locationNote = "BASED IN INDIA · Gujarat",
